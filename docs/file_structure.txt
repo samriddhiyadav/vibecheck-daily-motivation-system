@@ -1,0 +1,18 @@
+.
+|____.gitignore
+|____ai_service
+| |____.env
+| |____ai_service.php
+| |____quotes.json
+|____api
+| |____get_motivation.php
+| |____user_tracking.php
+|____config
+| |____database.php
+|____docs
+| |____file_structure.txt
+| |____schema.sql
+| |____VibeCheck.docx
+|____images
+|____index.php
+|____README.md

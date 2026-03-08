@@ -1,0 +1,149 @@
+{
+  "quotes": [
+    {
+      "text": "The only way to do great work is to love what you do.",
+      "author": "Steve Jobs",
+      "category": "Productivity",
+      "mood": "Happy",
+      "content_type": "quote"
+    },
+    {
+      "text": "Your limitation—it's only your imagination.",
+      "author": "Unknown",
+      "category": "Success",
+      "mood": "Energetic",
+      "content_type": "quote"
+    },
+    {
+      "text": "Push yourself, because no one else is going to do it for you.",
+      "author": "Unknown",
+      "category": "Fitness",
+      "mood": "Frustrated",
+      "content_type": "quote"
+    },
+    {
+      "text": "The secret of getting ahead is getting started.",
+      "author": "Mark Twain",
+      "category": "Productivity",
+      "mood": "Neutral",
+      "content_type": "quote"
+    },
+    {
+      "text": "The harder you work for something, the greater you'll feel when you achieve it.",
+      "author": "Unknown",
+      "category": "Success",
+      "mood": "Energetic",
+      "content_type": "quote"
+    },
+    {
+      "text": "Don't watch the clock; do what it does. Keep going.",
+      "author": "Sam Levenson",
+      "category": "Productivity",
+      "mood": "Frustrated",
+      "content_type": "quote"
+    },
+    {
+      "text": "Breathe. It's just a bad day, not a bad life.",
+      "author": "Unknown",
+      "category": "Mindfulness",
+      "mood": "Sad",
+      "content_type": "quote"
+    },
+    {
+      "text": "The only workout you regret is the one you didn't do.",
+      "author": "Unknown",
+      "category": "Fitness",
+      "mood": "Neutral",
+      "content_type": "quote"
+    },
+    {
+      "text": "Success doesn't just find you. You have to go out and get it.",
+      "author": "Unknown",
+      "category": "Success",
+      "mood": "Happy",
+      "content_type": "quote"
+    },
+    {
+      "text": "The present moment is the only time over which we have dominion.",
+      "author": "Thich Nhat Hanh",
+      "category": "Mindfulness",
+      "mood": "Neutral",
+      "content_type": "quote"
+    },
+    {
+      "text": "Strength doesn't come from what you can do. It comes from overcoming the things you once thought you couldn't.",
+      "author": "Rikki Rogers",
+      "category": "Fitness",
+      "mood": "Energetic",
+      "content_type": "quote"
+    },
+    {
+      "text": "Sometimes the smallest step in the right direction ends up being the biggest step of your life.",
+      "author": "Unknown",
+      "category": "Random",
+      "mood": "Sad",
+      "content_type": "quote"
+    },
+    {
+      "text": "The expert in anything was once a beginner.",
+      "author": "Helen Hayes",
+      "category": "Success",
+      "mood": "Frustrated",
+      "content_type": "quote"
+    },
+    {
+      "text": "You don't have to be perfect to be amazing.",
+      "author": "Unknown",
+      "category": "Mindfulness",
+      "mood": "Happy",
+      "content_type": "quote"
+    },
+    {
+      "text": "The body achieves what the mind believes.",
+      "author": "Unknown",
+      "category": "Fitness",
+      "mood": "Energetic",
+      "content_type": "quote"
+    }
+  ],
+  "challenges": [
+    {
+      "text": "Take a 5-minute break every hour today to stretch and breathe.",
+      "category": "Mindfulness",
+      "mood": "Neutral",
+      "content_type": "challenge"
+    },
+    {
+      "text": "Write down three things you're grateful for today.",
+      "category": "Mindfulness",
+      "mood": "Sad",
+      "content_type": "challenge"
+    },
+    {
+      "text": "Do 20 pushups right now!",
+      "category": "Fitness",
+      "mood": "Energetic",
+      "content_type": "challenge"
+    },
+    {
+      "text": "Organize your workspace for maximum productivity.",
+      "category": "Productivity",
+      "mood": "Happy",
+      "content_type": "challenge"
+    }
+  ],
+  "tips": [
+    {
+      "text": "When feeling overwhelmed, try the 5-5-5 breathing technique: breathe in for 5 seconds, hold for 5, exhale for 5.",
+      "category": "Mindfulness",
+      "mood": "Frustrated",
+      "content_type": "tip"
+    },
+    {
+      "text": "Start your day by completing your most important task first - it creates momentum.",
+      "category": "Productivity",
+      "mood": "Neutral",
+      "content_type": "tip"
+    }
+  ]
+}

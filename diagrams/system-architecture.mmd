@@ -1,0 +1,8 @@
+﻿graph TD
+    U[User Browser] --> I[index.php]
+    I --> G[/api/get_motivation.php/]
+    I --> T[/api/user_tracking.php/]
+    G --> DB[(MySQL)]
+    T --> DB
+    G --> A[ai_service.php]
+    A --> L[LLM Provider]

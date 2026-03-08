@@ -1,0 +1,20 @@
+﻿# Dependencies
+vendor/
+venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+.env.*
+ai_service/.env
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Runtime logs
+*.log
+logs/
